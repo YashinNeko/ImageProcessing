@@ -1,6 +1,6 @@
 This is a webcam-based image processing application that I created with p5.js. It uses your webcam and allows you to press the s key to take a snapshot of  the camera. When a snapshot has been made, it will be frozen and used in all the grids.
 As asked in the brief, the image is resized to 160x120.
-The first processing that happenns is conversions from greyscale and reducing brightness by 20%. Thiis is done with pixel arrays. A constraint is applied to make sure that the intensity values of the pixels don't go below 0. 
+The first processing that happens is conversions from greyscale and reducing brightness by 20%. Thiis is done with pixel arrays. A constraint is applied to make sure that the intensity values of the pixels don't go below 0. 
 Red, green andn blue values are also retrieved from the picture. Each coclour channel thenn has thresholds applied with sliders, so the user can see how different parts of the image are separated.
 I also implemented HSV and YCbCr conversions as per the colour space conversions pdf. I struggle to understand how these algorithms work still, which was probably the biggest struggle for me when trying to implement it, 
 but the references were perfect. I applied my thresholds to  the V value of the HSC and the Y value of theh YCbCr, being Value and Luminance respectively. 
